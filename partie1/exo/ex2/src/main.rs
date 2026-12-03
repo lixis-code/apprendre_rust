@@ -1,3 +1,5 @@
 fn main() {
-    println!("Hello, world!");
+    let a=10;
+    let b=32;
+    println!("{}", a+b);
 }
